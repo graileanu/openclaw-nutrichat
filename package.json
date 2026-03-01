@@ -1,0 +1,19 @@
+{
+  "name": "openclaw-nutrichat",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "NutriChat nutrition tracker plugin for OpenClaw",
+  "author": "graileanu",
+  "license": "MIT",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "0.34.47"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

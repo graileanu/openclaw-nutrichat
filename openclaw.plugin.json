@@ -1,0 +1,18 @@
+{
+  "id": "nutrichat",
+  "name": "NutriChat",
+  "description": "Nutrition tracker integration. View meals, daily summaries, macros, and eating patterns via the NutriChat REST API.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiUrl": { "type": "string" },
+      "apiKey": { "type": "string" }
+    },
+    "required": ["apiUrl", "apiKey"]
+  },
+  "uiHints": {
+    "apiUrl": { "label": "API URL", "placeholder": "https://api.nutri.chat" },
+    "apiKey": { "label": "API Key", "sensitive": true }
+  }
+}
